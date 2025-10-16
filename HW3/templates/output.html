@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile Output</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2 class="page-title">Social Media Profile</h2>
+        <div class="profile-info">
+            <p><strong>First Name:</strong> {{ fname }}</p>
+            <p><strong>Last Name:</strong> {{ lname }}</p>
+            <p><strong>Sex:</strong> {{ sex }}</p>
+            <p><strong>Civil Status:</strong> {{ cs }}</p>
+            <p><strong>Location:</strong> {{ loc }}</p>
+        </div>
+    </div>
+</body>
+</html>
